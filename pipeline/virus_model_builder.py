@@ -9,13 +9,6 @@ from utils.preprocessing import Preprocessing
 class VirusModelBuilder:
     """
     Builder : construit pas à pas un VirusDiagnosisSystem complet.
-
-    Ordre des étapes (imposé, une erreur claire est levée sinon) :
-        load_data -> split_data -> scale_features -> build_dataset
-        -> train_model -> build
-
-    Chaque étape retourne `self` (interface fluide) et peut être testée
-    individuellement.
     """
 
     def __init__(self, model, data_path, test_size=0.25, random_state=42):
