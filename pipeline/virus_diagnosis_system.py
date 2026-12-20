@@ -5,10 +5,6 @@ from pipeline.predictor import ClinicalPredictor
 class VirusDiagnosisSystem:
     """
     Produit final du pattern Builder.
-
-    Objet complet et prêt à l'emploi : il regroupe le modèle entraîné,
-    le scaler ajusté et le jeu de test. Il est construit uniquement par
-    VirusModelBuilder et n'expose aucune logique de construction.
     """
 
     def __init__(self, model, scaler, X_test, y_test):
