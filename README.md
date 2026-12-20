@@ -2,9 +2,6 @@
 
 Système de diagnostic automatique du diabète à partir de données patients et de modèles de Machine Learning.
 
-TP de Génie logiciel pour l'IA : application des design patterns **Builder** et **Strategy**.
-Master 2 Intelligence Artificielle, Université Cadi Ayyad, FSSM.
-
 ## Design patterns
 
 ### Builder
